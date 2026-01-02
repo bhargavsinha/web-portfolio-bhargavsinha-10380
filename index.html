@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhargav Sinha | Portfolio</title>
+    <style>
+        /* General Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; scroll-behavior: smooth; }
+        body { background-color: #f4f7f6; color: #333; line-height: 1.6; }
+        
+        /* Navigation */
+        header { background: #1a252f; color: white; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav { display: flex; justify-content: space-around; align-items: center; max-width: 1100px; margin: auto; }
+        nav a { color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #3498db; }
+
+        /* Hero Section */
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; color: white; padding: 0 20px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; letter-spacing: 1px; }
+        .hero p { font-size: 1.4rem; margin-bottom: 25px; color: #bdc3c7; }
+        .btn { background: #3498db; color: white; padding: 12px 30px; text-decoration: none; border-radius: 30px; transition: 0.3s; font-weight: bold; }
+        .btn:hover { background: #2980b9; box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4); }
+
+        /* Content Sections */
+        .container { max-width: 1100px; margin: auto; padding: 100px 20px; }
+        h2 { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: #2c3e50; position: relative; }
+        h2::after { content: ''; width: 50px; height: 4px; background: #3498db; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+
+        /* Skills */
+        .skills-container { text-align: center; background: white; padding: 40px; border-radius: 15px; }
+        .skill-tag { display: inline-block; background: #eef2f3; color: #2c3e50; padding: 8px 20px; border-radius: 5px; margin: 8px; font-weight: 600; border-left: 4px solid #3498db; }
+
+        /* Project Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; border-top: 5px solid #3498db; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 12px 30px rgba(0,0,0,0.1); }
+        .card h3 { margin-bottom: 15px; color: #2c3e50; }
+
+        /* Contact Section */
+        .contact-info { text-align: center; font-size: 1.1rem; }
+        .contact-info p { margin: 10px 0; }
+        .email-link { color: #3498db; text-decoration: none; font-weight: bold; }
+
+        /* Footer */
+        footer { background: #1a252f; color: white; text-align: center; padding: 30px 0; margin-top: 50px; }
+        .social-links a { color: white; margin: 0 10px; text-decoration: none; opacity: 0.8; }
+        .social-links a:hover { opacity: 1; color: #3498db; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><strong>BS</strong> Portfolio</div>
+            <div class="links">
+                <a href="#about">About</a>&nbsp;&nbsp;
+                <a href="#skills">Skills</a>&nbsp;&nbsp;
+                <a href="#projects">Projects</a>&nbsp;&nbsp;
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hi, I'm Bhargav Sinha</h1>
+        <p>B.Tech CSE Student | Future Software Engineer</p>
+        <a href="#projects" class="btn">Explore My Work</a>
+    </section>
+
+    <div class="container" id="about">
+        <h2>About Me</h2>
+        <p style="text-align: center; max-width: 800px; margin: auto; font-size: 1.1rem;">
+            I am a 1st-year Computer Science & Engineering student at the start of an exciting journey in tech. 
+            I am currently focusing on building a strong foundation in Web Development and Programming logic. 
+            I am a quick learner and passionate about creating clean, user-friendly digital experiences.
+        </p>
+    </div>
+
+    <div class="container" id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+            <span class="skill-tag">HTML5 / CSS3</span>
+            <span class="skill-tag">C Programming</span>
+            <span class="skill-tag">Python Basics</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Git & GitHub</span>
+        </div>
+    </div>
+
+    <div class="container" id="projects">
+        <h2>My Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Static Portfolio Website</h3>
+                <p>Designed and developed a responsive personal portfolio using modern CSS layouts like Flexbox and Grid.</p>
+            </div>
+            <div class="card">
+                <h3>C Logic Implementation</h3>
+                <p>Developed several small-scale console applications in C to master loops, arrays, and memory management.</p>
+            </div>
+            <div class="card">
+                <h3>Scientific Calculator</h3>
+                <p>A project focusing on building a functional UI/UX for complex mathematical operations (Upcoming).</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-info">
+            <p>I am always open to discussing new projects or creative ideas.</p>
+            <p>Email: <a href="mailto:bhargavsinha712@gmail.com" class="email-link">bhargavsinha712@gmail.com</a></p>
+            <div class="social-links" style="margin-top: 20px;">
+                <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Twitter</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Bhargav Sinha. Built with Passion for Code.</p>
+    </footer>
+
+</body>
+</html>
